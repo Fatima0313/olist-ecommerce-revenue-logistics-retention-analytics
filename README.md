@@ -37,14 +37,14 @@ While Olist achieved strong top-line growth—peaking during Black Friday—deep
 ## Dashboard Walkthrough & Business Storytelling
 
 ### 1. Sales & Revenue Performance
-![Sales & Revenue Performance](assets/page1_sales_revenue.png)
+![Sales & Revenue Performance](sales_revenue.png)
 - **Seasonality & Black Friday Surge:** Tracks **R$ 15.42M** in realized GMV across **96.5K** delivered orders (**R$ 159.85 AOV**, **16.63% freight-to-price ratio**), highlighting the **November 2017 Black Friday peak (R$ 1.18M)**.
 - **Category Concentration vs. Satisfaction Risk:** Just **10 of 74 categories generate 62.4%** of revenue (`health_beauty` R$ 1.23M, `watches_gifts` R$ 1.17M, `bed_bath_table` R$ 1.02M), but scatter-plot risk analysis flags `bed_bath_table` (**3.92**) and `furniture_decor` (**3.95**) below the 4.0 satisfaction threshold.
 
 ---
 
 ### 2. Delivery & Operational Performance
-![Delivery & Operational Performance](assets/page2_delivery_operations.png)
+![Delivery & Operational Performance](delivery_operations.png)
 - **Order Pipeline Bottleneck:** Decomposes the **12.56-day** average delivery cycle into payment approval (**0.43 days / 3.4%**), seller handling (**2.80 days / 22.3%**), and **3PL carrier transit (9.33 days / 74.3%)**.
 - **SLA Impact on Customer Ratings:** Demonstrates an inverse cross-over—on-time orders average **4.29 stars** (**6.52%** 1-star rate), whereas late orders drop to **2.57 stars** (**45.14%** 1-star rate).
 - **Regional Disparities:** Northern/Northeastern states (`AL` at **23.9% late**, `MA` at **19.7% late**) face severe transit delays, while `RJ` (**13.5% late across 12,350 orders**) represents the highest-volume logistics risk.
@@ -52,7 +52,7 @@ While Olist achieved strong top-line growth—peaking during Black Friday—deep
 ---
 
 ### 3. Customer Retention & Cohorts
-![Customer Retention & Cohorts](assets/page3_retention_cohorts.png)
+![Customer Retention & Cohorts](retention_cohorts.png)
 - **Leaky Bucket Reality:** **97.0% (90,557)** of customers never place a second order; early 2017 cohorts retained best (`Jan 2017` at **7.25%**), while Black Friday volume (`Nov 2017`, `7,060` buyers) yielded only **3.16%** repeat retention.
 - **60-Day Critical Retention Window:** Cohort decay analysis shows **~66% of all repeat orders occur within 0 to 2 months** of the first purchase (`Month 0: 1,284`, `Month 1: 471`, `Month 2: 293`).
 
@@ -69,14 +69,14 @@ Running a T-SQL diagnostic comparing delivery and review metrics across buyer se
 ---
 
 ### 4. Customer Value & RFM Segments
-![Customer Value & RFM Segments](assets/page4_customer_rfm_value.png)
+![Customer Value & RFM Segments](customer_rfm_value.png)
 - **Repeat Buyer Multiplier:** Repeat customers (**3.0%** of the user base) generate **5.60% (R$ 864.36K)** of revenue with nearly **2x higher LTV (R$ 308.6 vs. R$ 160.8)**, led by **VIP Repeat Champions** (`952` customers at **R$ 571.50 LTV**).
 - **Priority #1 Retention Target:** **5,434 Recent High-Spenders** (AOV **R$ 432.02**, **R$ 2.35M** revenue) out-earn `20,867` Recent Standard Buyers (`R$ 1.97M`) with one-fourth the headcount—making them the highest-ROI target for immediate second-order vouchers.
 
 ---
 
 ### 5. Seller & Category Quality Risk
-![Seller & Category Quality Risk](assets/page5_seller_category_risk.png)
+![Seller & Category Quality Risk](seller_category_risk.png)
 - **High-Volume Category Quality Risk:** Filtering for major categories (`≥500 items sold`) reveals that bulky goods—led by **`office_furniture` (17.07% 1-star rate)**, **`bed_bath_table` (11.79%)**, and **`furniture_decor` (11.35%)**—suffer highest dissatisfaction due to multi-box shipping and transit damage.
 - **Seller Geographic Concentration & Watchlist:** Over **60% of active sellers (1,849 of 3,095)** operate out of São Paulo (`SP`). Isolating high-volume underperforming sellers (`≥100` orders, `<3.80` rating) identifies a small group of SP-heavy sellers with late delivery rates up to **19.5%** and ratings as low as **2.80**.
 
@@ -92,4 +92,3 @@ Running a T-SQL diagnostic comparing delivery and review metrics across buyer se
 
 ## Documentation & Case Study PDFs
 - [Executive Analytics Case Study (PDF)](docs/Olist_Ecommerce_Analytics_Case_Study.pdf)
-- [Visual Storytelling & Chart-by-Chart Guide (PDF)](docs/Olist_Dashboard_Visual_Storytelling_Guide.pdf)
